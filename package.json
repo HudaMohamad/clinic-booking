@@ -1,0 +1,5 @@
+{
+  "name": "dental-clinic",
+  "private": true,
+  "workspaces": ["apps/*"]
+}
